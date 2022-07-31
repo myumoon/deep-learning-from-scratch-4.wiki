@@ -1,2 +1,18 @@
 # 4章
 
+## 反復方策評価
+
+![ch04_policy_eval](https://user-images.githubusercontent.com/8142646/182034220-4adc144a-884d-41ae-b78b-c5463512b187.gif)
+
+
+## 方策反復法(Policy Iteration)
+評価と改善を繰り返す  
+これによりA^^Sのオーダーを回避する  
+```
+# 各マスを評価
+V = policy_eval(pi, V, env, gamma, threshold)
+
+# 各マスごとに評価が最大のアクションを返す
+new_pi = greedy_policy(V, env, gamma)
+```
+![ch04_greedy_policy](https://user-images.githubusercontent.com/8142646/182034223-3cbc3135-a864-42f6-9a46-1fbda8bc5e4f.gif)
