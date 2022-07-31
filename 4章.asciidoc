@@ -13,5 +13,6 @@ V = policy_eval(pi, V, env, gamma, threshold)
 # 各マスごとに評価が最大のアクションを返す
 new_pi = greedy_policy(V, env, gamma)
 ```
+
 image::https://user-images.githubusercontent.com/8142646/182034819-48af3d7a-0db1-4341-9208-f3ed325a810f.gif[ch04_greedy_policy]
 
