@@ -1,10 +1,12 @@
 # 4章
 
 ## 反復方策評価
+評価を1マップ分やるのを繰り返すのをあまり評価が変わらなくなるまで行う
+
 image::https://user-images.githubusercontent.com/8142646/182034220-4adc144a-884d-41ae-b78b-c5463512b187.gif[ch04_policy_eval]
 
 ## 方策反復法(Policy Iteration)
-評価と改善を繰り返す  
+評価を1マップ分やった後に1マップの改善を行うのを繰り返す  
 これによりA^^Sのオーダーを回避する  
 ```
 # 各マスを評価
@@ -15,4 +17,13 @@ new_pi = greedy_policy(V, env, gamma)
 ```
 
 image::https://user-images.githubusercontent.com/8142646/182034819-48af3d7a-0db1-4341-9208-f3ed325a810f.gif[ch04_greedy_policy]
+
+## 価値反復法(Value Iteration)
+評価と改善を交互に行う  
+方策は含まれない  
+周囲4マスを評価して  
+```V[state] = max(評価:r * 割引率:gamma * 調査マスの価値:v)```  
+の1マス分の価値を入れたらよくねという方法  
+
+image::https://user-images.githubusercontent.com/8142646/182040405-7eeb3270-8f17-4443-b65b-4fd6271ce50b.gif[ch04_value_iter]
 
