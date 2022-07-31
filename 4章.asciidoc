@@ -2,7 +2,7 @@
 
 ## 反復方策評価
 
-![ch04_policy_eval](https://user-images.githubusercontent.com/8142646/182034220-4adc144a-884d-41ae-b78b-c5463512b187.gif)
+[<img src="https://user-images.githubusercontent.com/8142646/182034220-4adc144a-884d-41ae-b78b-c5463512b187.gif" width="200px">](https://user-images.githubusercontent.com/8142646/182034220-4adc144a-884d-41ae-b78b-c5463512b187.gif)
 
 
 ## 方策反復法(Policy Iteration)
