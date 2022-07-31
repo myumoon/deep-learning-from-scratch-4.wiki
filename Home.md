@@ -7,7 +7,7 @@
 | 1章 | | | |
 | 2章 | | | |
 | 3章 | | | V = 動いたときの行動の価値？ |
-| 4章 | [4章](https://github.com/myumoon/deep-learning-from-scratch-4/wiki/4%E7%AB%A0) | | |
+| 4章 | [4章|4章] | | |
 | 5章 | | | |
 | 6章 | | | |
 | 7章 | | | |
